@@ -1,0 +1,7 @@
+NEXT                                 LEFT LAST                              PASSED UNIT                             ACTIVATES
+Sun 2025-11-30 19:40:24 PST            7h Thu 2025-11-27 20:20:23 PST      16h ago systemd-tmpfiles-clean.timer     systemd-tmpfiles-clean.service
+Mon 2025-12-01 00:00:00 PST           11h Sun 2025-11-30 00:32:06 PST 4h 47min ago shadow.timer                     shadow.service
+Mon 2025-12-01 10:02:22 PST           21h Sun 2025-11-30 04:14:39 PST  1h 4min ago man-db.timer                     man-db.service
+Sun 2025-12-07 18:44:56 PST 1 week 0 days Thu 2025-11-27 13:57:55 PST            - archlinux-keyring-wkd-sync.timer archlinux-keyring-wkd-sync.service
+
+4 timers listed.

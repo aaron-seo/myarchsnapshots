@@ -1,0 +1,5 @@
+minecraft-launcher
+visual-studio-code-bin
+xone-dkms
+yay
+yay-debug
